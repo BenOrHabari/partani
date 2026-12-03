@@ -1,0 +1,18 @@
+{
+  "name": "partani",
+  "private": true,
+  "description": "לו״ז פרטני – scheduling individual lessons for students (static web app, no build step).",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "prettier": "^3.0.0"
+  }
+}
